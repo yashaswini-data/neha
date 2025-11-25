@@ -1,0 +1,192 @@
+/* ------------------------------
+   Global Styles
+------------------------------ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #74ABE2, #5563DE);
+    height: 100vh;
+}
+
+/* ------------------------------
+   Home Page
+------------------------------ */
+.home-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.home-container {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 50px 70px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+    color: #fff;
+    animation: fadeIn 1s ease;
+}
+
+.home-title {
+    font-size: 36px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.home-subtitle {
+    font-size: 22px;
+    margin-bottom: 40px;
+    font-weight: 400;
+}
+
+.home-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.home-btn {
+    text-decoration: none;
+    color: white;
+    background: #4CAF50;
+    padding: 14px 30px;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.home-btn:hover {
+    transform: scale(1.1);
+    background: #388E3C;
+}
+
+.home-btn.student {
+    background: #0099FF;
+}
+
+.home-btn.student:hover {
+    background: #007ACC;
+}
+
+.home-btn.faculty {
+    background: #FF7043;
+}
+
+.home-btn.faculty:hover {
+    background: #E64A19;
+}
+
+/* ------------------------------
+   Login Forms (Student / Faculty)
+------------------------------ */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+}
+
+.login-box {
+    background-color: #fff;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.login-box button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.3s;
+}
+
+.login-box button:hover {
+    background: #388E3C;
+}
+
+/* ------------------------------
+   Dashboards & Tables
+------------------------------ */
+.dashboard {
+    background-color: #f4f7fb;
+    padding: 20px;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+.dashboard h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.table-container {
+    display: flex;
+    justify-content: center;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #5563DE;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+button, .btn {
+    background: #5563DE;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    background: #3848C0;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
